@@ -1,0 +1,5 @@
+# Conductor local artifacts — don't commit these
+state.json
+snapshot.json
+last-test-result.json
+review-state-*.json

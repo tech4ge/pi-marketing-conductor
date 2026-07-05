@@ -1,0 +1,62 @@
+# Sprint 1 Implementation — Directive Improvement Plan
+
+**Date:** 2026-05-18
+**Status:** ✅ Complete
+
+## Summary
+
+All 3 P0 changes from the Directive Improvement Plan have been implemented across 6 SKILL.md files. All edits are targeted insertions/replacements — no full file rewrites.
+
+---
+
+## Change 1: Gap Closer Protocol — Added to 6 Synthesis Skills
+
+**Status:** ✅ Complete (6/6 files)
+
+The Gap Closer Protocol block was inserted immediately before the "Output Format" or "Output" section in each file:
+
+| # | File | Insertion Point | Status |
+|---|------|----------------|--------|
+| 1 | `viability-score/SKILL.md` | Before `## Output Format` | ✅ |
+| 2 | `market-gap-analysis/SKILL.md` | Before `## Output Format` | ✅ |
+| 3 | `unit-economics/SKILL.md` | Before `## Output` | ✅ |
+| 4 | `content-strategy/SKILL.md` | Before `## Output` | ✅ |
+| 5 | `website-gap-analysis/SKILL.md` | Before `## Output` | ✅ |
+| 6 | `content-writing/SKILL.md` | Before `## Output Format` | ✅ |
+
+---
+
+## Change 2: "Close Before You Flag" — Replace Weak Directives
+
+**Status:** ✅ Complete (2/2 files)
+
+### viability-score/SKILL.md
+- **Found:** `Don't hallucinate evidence — if a document doesn't exist, note it as a gap and score accordingly.`
+- **Replaced with:** The full "close before you flag" directive including web_search requirement, cross-reference instruction, 2+ search attempt minimum, three gap categories (Closeable now / Closeable with effort / Structurally uncloseable), and reference to Gap Closer Protocol.
+- **Location:** Step 1 of Scoring Process
+
+### unit-economics/SKILL.md
+- **Found:** `**Always cite sources.** A stress test without evidence is just an opinion.` (implicit permission to flag gaps without attempting to close them, within the Research Requirements section)
+- **Replaced with:** The full "close before you flag" directive adapted for unit-economics context: validating assumptions rather than closing gaps, cross-referencing pipeline artifacts (pricing-strategy, business-strategy, competitive-analysis), three categories renamed for UE context (Validatable now / Needs client data / Structurally unknown), and reference to Gap Closer Protocol.
+- **Location:** Research Requirements subsection
+
+---
+
+## Change 3: Cross-Skill Evidence Mining — Added to Viability-Score Step 1
+
+**Status:** ✅ Complete
+
+- **Location:** Between Step 1 ("Read All Available Artifacts") and Step 2 ("Score Each Criterion") in viability-score/SKILL.md
+- **Content:** Full Cross-Skill Evidence Mining table with 8 dimension rows mapping each dimension to its primary artifact AND the additional artifacts that should be checked for supporting evidence
+- **Mandatory rule added:** "If ANY artifact contains evidence relevant to a criterion, cite it. Do not score a criterion as 'Absent' or 'Claimed' if evidence exists in a non-primary artifact."
+
+---
+
+## Verification
+
+All 6 files were re-read after edits to confirm:
+1. Gap Closer Protocol is present and properly formatted in all 6 files
+2. The "close before you flag" replacement text is correct in viability-score and unit-economics
+3. The Cross-Skill Evidence Mining table is present in viability-score between Step 1 and Step 2
+4. All existing content is preserved — no sections were lost or corrupted
+5. Insertion points are natural and well-integrated with surrounding content

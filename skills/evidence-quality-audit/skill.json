@@ -1,0 +1,5 @@
+{
+  "name": "evidence-quality-audit",
+  "description": "Grade the quality of all evidence produced so far, identify closeable gaps, and determine whether the pipeline is ready for strategy-building. Runs between Phase 1 (Discovery) and Phase 2 (Foundation).",
+  "version": "1.0.0"
+}

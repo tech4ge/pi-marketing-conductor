@@ -1,0 +1,182 @@
+# Sprint 3 Verification Report
+
+**Date:** 2026-05-18  
+**Verifier:** Independent verification subagent
+
+---
+
+## Change 8: Evidence Quality Audit — New Skill
+
+### File 1: `skills/evidence-quality-audit/SKILL.md`
+**Status: ✅ EXISTS**
+
+| Requirement | Found | Status |
+|---|---|---|
+| Overview section explaining pipeline position (between Phase 1 and Phase 2) | Yes — "A pipeline quality gate that runs between Phase 1 (Discovery) and Phase 2 (Foundation)" and "Pipeline position: Between market-gap-analysis and positioning in the pipeline" | ✅ PASS |
+| Evidence Inventory table template with 7 columns (Source Artifact, Evidence Type, Topics Covered, Quality Grade, Downstream Consumers, Gaps Identified, Closeable Now?) | Yes — all 7 columns present in correct order | ✅ PASS |
+| Quality Grade definitions (A through F with specific criteria) | Yes — grades A through F defined with criteria table (Strong → No evidence exists) | ✅ PASS |
+| Evidence Type definitions (Human primary, Digital primary, Secondary, Mixed) | Yes — all 4 types defined under "Evidence Type Definitions" | ✅ PASS |
+| Closeable Gaps section with action items and mandatory gap-closing for Critical/High priority | Yes — Step 2 contains Closeable Gaps table, and explicit "You MUST attempt to close Critical and High priority gaps" instruction | ✅ PASS |
+| Gap Closure Attempts table for documenting search results | Yes — in Output Format template: "#, Gap, Queries Run, Found, Result, New Grade" columns | ✅ PASS |
+| Unqualified Evidence Warnings format | Yes — Step 3 with ⚠️ warning template | ✅ PASS |
+| Pipeline Readiness Verdict (READY / READY WITH CAVEATS / NOT READY) | Yes — Step 4 with all three verdicts and emoji indicators | ✅ PASS |
+| Output format template | Yes — complete markdown template provided | ✅ PASS |
+| Common Triggers section | Yes — "Common Triggers" section at the bottom | ✅ PASS |
+
+### File 2: `skills/evidence-quality-audit/skill.json`
+**Status: ✅ EXISTS**
+
+| Requirement | Found | Status |
+|---|---|---|
+| name field | "evidence-quality-audit" | ✅ PASS |
+| description field | "Grade the quality of all evidence produced so far, identify closeable gaps, and determine whether the pipeline is ready for strategy-building. Runs between Phase 1 (Discovery) and Phase 2 (Foundation)." | ✅ PASS |
+| version field | "1.0.0" | ✅ PASS |
+
+### File 3: `AGENTS.md` updates (evidence-quality-audit references)
+**Status: ❌ CANNOT VERIFY — AGENTS.md NOT FOUND**
+
+AGENTS.md does not exist at the expected path (`/home/twsowerby/Documents/projects/pi-extensions/pi-marketing-conductor/AGENTS.md`) or any variant tested (agents.md, AGENT.md, docs/AGENTS.md, etc.). The filesystem returned ENOENT for all attempts.
+
+The following Change 8 requirements for AGENTS.md **could not be verified**:
+- Phase 1 pipeline diagram includes `evidence-quality-audit` after `market-gap-analysis`
+- Pipeline description mentions evidence-quality-audit grading Phase 1 evidence
+- Skills Available section includes evidence-quality-audit
+
+**Change 8 Verdict: PARTIAL PASS** — Skill files fully correct; AGENTS.md references cannot be verified.
+
+---
+
+## Change 9: Shared Research Protocols
+
+### File 1: `skills/shared/research-protocols.md`
+**Status: ✅ EXISTS**
+
+| Requirement | Found | Status |
+|---|---|---|
+| General Principles (5 rules) | Yes — 5 numbered principles (2+ queries, first-party sources, exact quotes, recency, cross-validate) | ✅ PASS |
+| Platform-Specific Protocol: Reddit | Yes — with search operators, what to extract, quality guardrails | ✅ PASS |
+| Platform-Specific Protocol: G2/Capterra | Yes — with search operators, what to extract, quality guardrails | ✅ PASS |
+| Platform-Specific Protocol: Industry Reports | Yes — with search operators, what to extract, quality guardrails | ✅ PASS |
+| Platform-Specific Protocol: Forums/Communities | Yes — with search operators, what to extract, quality guardrails | ✅ PASS |
+| Platform-Specific Protocol: Google Trends | Yes — with search approach, what to extract | ✅ PASS |
+| Platform-Specific Protocol: Job Postings | Yes — with search operators, what to extract | ✅ PASS |
+| Platform-Specific Protocol: Competitor Websites | Yes — with approach, quality guardrails | ✅ PASS |
+| Each protocol includes: search operators | Yes — all protocols except Google Trends (uses "Search approach") and Competitor Websites (uses "Approach") have explicit search operators | ✅ PASS |
+| Each protocol includes: what to extract | Yes — all protocols have this section | ✅ PASS |
+| Each protocol includes: quality guardrails | Yes — all protocols except Google Trends have explicit guardrails section. Google Trends doesn't have a separate guardrails subsection but includes similar guidance inline. Competitor Websites has quality guardrails. | ⚠️ MINOR — Google Trends lacks a dedicated "Quality guardrails" subsection |
+| Evidence Quality Scoring Guide (Strong, Moderate, Weak, Anecdotal) | Yes — table with all 4 levels, definitions, and examples | ✅ PASS |
+| Integration with Skills section | Yes — references customer-research, viability-score, market-gap-analysis, unit-economics, content-writing | ✅ PASS |
+
+**Change 9 Verdict: PASS** (with one minor note: Google Trends protocol lacks a dedicated quality guardrails subsection, though this is arguably appropriate for the nature of the data source)
+
+---
+
+## Change 10: Evidence Provenance Trail — viability-score output
+
+### File: `skills/viability-score/SKILL.md`
+
+| Requirement | Found | Status |
+|---|---|---|
+| Criterion-Level Detail table has 6 columns: #, Criterion, Score, Evidence Source, Evidence Type, Gap Action | Yes — in Output Format section: `\| # \| Criterion \| Score \| Evidence Source \| Evidence Type \| Gap Action \|` | ✅ PASS |
+| Column headers in correct order | Yes — # → Criterion → Score → Evidence Source → Evidence Type → Gap Action | ✅ PASS |
+| At least one example row demonstrates the new columns | Yes — example row: `1.1 \| Problem clearly defined and specific \| 2.5 \| customer-research.md (Reddit mining, 3 subs), feature-gap-analysis.md (demand-validated gap) \| Digital primary + cross-skill validation \| Closeable now → search completed; upgraded from 2 to 2.5` | ✅ PASS |
+
+**Change 10 Verdict: PASS**
+
+---
+
+## Change 11: Delegation Closure Check — AGENTS.md
+
+**Status: ❌ CANNOT VERIFY — AGENTS.md NOT FOUND**
+
+The following Change 11 requirements **could not be verified**:
+- Mandatory Skill Enforcement numbered list includes a new item (should be #6 or later) covering delegation closure check
+- The item specifies all 4 verification checks: (a) file exists AND non-trivial, (b) evidence types present, (c) quality guardrails present, (d) gaps categorized
+- Mandatory Enforcement Points section includes DELEGATION-CLOSURE-CHECK
+
+**Change 11 Verdict: FAIL** — file not found; cannot verify any of the required content.
+
+---
+
+## Sprint 1 & 2 Integrity Check
+
+### viability-score/SKILL.md — Sprint 1 & 2 features
+
+| Feature (Sprint) | Found | Status |
+|---|---|---|
+| Gap Closer Protocol (Sprint 1) | Yes — "## Gap Closer Protocol (MANDATORY for all flagged gaps)" section present with full classification and action protocols | ✅ INTACT |
+| Close Before You Flag (Sprint 1) | Yes — in Step 1: "But before flagging any gap, attempt to close it using available tools" and "Only flag a gap as unresolvable after you have made at least 2 distinct search attempts" | ✅ INTACT |
+| Cross-Skill Evidence Mining (Sprint 1) | Yes — "Cross-Skill Evidence Mining (MANDATORY before scoring)" section with Evidence Map table for all 8 dimensions | ✅ INTACT |
+| Completeness Self-Assessment (Sprint 1) | Yes — "## Completeness Self-Assessment (MANDATORY — complete before saving)" with all 6 checkboxes | ✅ INTACT |
+| Researched+ (2.5) tier (Sprint 2) | Yes — Score of 2.5 defined in Evidence Grading Scale with full explanation | ✅ INTACT |
+
+### AGENTS.md — Sprint 2 validation gate updates
+**Status: ❌ CANNOT VERIFY — AGENTS.md NOT FOUND**
+
+Could not verify Sprint 2 validation gate updates (Unit Economics, Viability Score, Content Strategy, Content Edit) because the file does not exist on the local filesystem.
+
+---
+
+## Formatting & Consistency Check
+
+### evidence-quality-audit/SKILL.md
+- ✅ All markdown tables properly formed with consistent delimiters
+- ✅ No missing headers
+- ✅ No duplicate content detected
+- ✅ References to evidence-quality-audit are consistent (skill name used consistently)
+
+### evidence-quality-audit/skill.json
+- ✅ Valid JSON format
+
+### research-protocols.md
+- ✅ All markdown tables properly formed
+- ✅ No missing headers or broken delimiters
+- ✅ Consistent formatting across all protocol sections
+
+### viability-score/SKILL.md
+- ✅ All markdown tables properly formed
+- ✅ New 6-column Criterion-Level Detail table properly formatted
+- ✅ No duplicate content detected
+- ✅ Consistent with existing content (no conflicts with Sprint 1 & 2 changes)
+
+---
+
+## Summary
+
+| Change | Verdict | Notes |
+|---|---|---|
+| **Change 8: Evidence Quality Audit** | ⚠️ PARTIAL PASS | Skill files (SKILL.md, skill.json) fully correct and complete. AGENTS.md references cannot be verified — file not found. |
+| **Change 9: Shared Research Protocols** | ✅ PASS | All required content present. Minor: Google Trends lacks dedicated quality guardrails subsection. |
+| **Change 10: Evidence Provenance Trail** | ✅ PASS | All 6 columns present in correct order with example row. |
+| **Change 11: Delegation Closure Check** | ❌ FAIL | Cannot verify — AGENTS.md not found on filesystem. |
+| **Sprint 1 & 2 Integrity (viability-score)** | ✅ INTACT | All Sprint 1 & 2 features preserved in viability-score/SKILL.md. |
+| **Sprint 1 & 2 Integrity (AGENTS.md)** | ❌ UNKNOWN | File not found; cannot verify. |
+| **Formatting & Consistency** | ✅ PASS | No broken tables, missing headers, or duplicate content in any verified file. |
+
+---
+
+## Overall Verdict: ⚠️ CONDITIONAL FAIL
+
+### Reasoning
+Three of four changes (9, 10) and all verified integrity checks pass. However:
+
+1. **AGENTS.md is missing from the local filesystem.** This blocks verification of:
+   - Change 8's pipeline diagram and skills list references
+   - Change 11 entirely (Delegation Closure Check)
+   - Sprint 2 integrity (validation gate updates)
+
+2. Without AGENTS.md, it is impossible to confirm whether critical pipeline integration and enforcement mechanisms were implemented.
+
+### What Must Happen
+- **AGENTS.md must be located or created** before the verification can be completed for Changes 8 and 11.
+- If AGENTS.md was never created as part of Sprint 3, then **Changes 8 and 11 are only partially implemented**, and the overall Sprint 3 implementation is incomplete.
+- If AGENTS.md exists but was not found in the tested paths, the supervisor should provide the correct path for re-verification.
+
+### Verified Files (complete and correct as specified)
+- `skills/evidence-quality-audit/SKILL.md` ✅
+- `skills/evidence-quality-audit/skill.json` ✅
+- `skills/shared/research-protocols.md` ✅
+- `skills/viability-score/SKILL.md` ✅ (including Sprint 3 addition of 6-column provenance table and Sprint 1 & 2 features intact)
+
+### Missing Files
+- `AGENTS.md` ❌ — not found at any expected path

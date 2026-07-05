@@ -1,0 +1,3 @@
+## Spec Review Summary
+
+PASS — full-strategy.md: market-sizing inserted as step 3 between customer-research and positioning, all steps renumbered 1-14 sequentially, pipeline order string includes MARKET-SIZING, rationale paragraph added. README.md: skills count updated to 24, market-sizing added to Research table, dependency graph updated with market-sizing node, directory tree includes market-sizing.md.

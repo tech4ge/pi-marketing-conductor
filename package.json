@@ -1,0 +1,11 @@
+{
+  "name": "pi-marketing-conductor",
+  "version": "1.0.0",
+  "description": "Marketing and go-to-market skills, prompt templates, and tools for Pi. Organise strategies by client with structured briefs, GTM plans, competitive analysis, and more.",
+  "keywords": ["pi-package"],
+  "pi": {
+    "extensions": ["./extensions"],
+    "skills": ["./skills"],
+    "prompts": ["./prompts"]
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "willingness-to-pay",
+  "description": "Validate whether customers will pay for a product/service at a given price point. Mines price-sensitivity signals, competitor pricing sentiment, and proxy purchase behavior to produce a WTP range estimate with confidence levels.",
+  "version": "1.0.0"
+}

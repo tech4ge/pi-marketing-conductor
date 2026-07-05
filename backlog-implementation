@@ -1,0 +1,41 @@
+# Backlog Implementation — Changes 12, 13, 14
+
+*Completed: 2026-05-18*
+
+## Summary
+
+All 3 backlog items have been implemented: 2 new skills created (competitor-review-mining, willingness-to-pay) and 1 existing skill enhanced (viability-score Score Change Justification Log). AGENTS.md updated to register both new skills.
+
+## Changes Made
+
+### Change 12: Competitor Review Mining — New Skill ✅
+
+**Created:**
+- `skills/competitor-review-mining/SKILL.md` — Full skill definition with 5-step mining process (identify competitors, mine reviews via search, analyze/categorize into pain/wish-list/switching themes, extract VOC gold, quality assessment), output template, common triggers, and related skills
+- `skills/competitor-review-mining/skill.json` — Valid JSON with name, description, version 1.0.0
+
+### Change 13: Willingness-to-Pay Validator — New Skill ✅
+
+**Created:**
+- `skills/willingness-to-pay/SKILL.md` — Full skill definition with 7-step validation process (define WTP question, mine price-sensitivity signals, analyze competitor pricing/review sentiment, find proxy products, check existing customer data, produce WTP range estimate, implications for strategy), output template, common triggers, and related skills
+- `skills/willingness-to-pay/skill.json` — Valid JSON with name, description, version 1.0.0
+
+### Change 14: Score Change Justification Log — Enhance viability-score ✅
+
+**Modified:**
+- `skills/viability-score/SKILL.md` — Added "## Score Change Justification Log (for re-scores only)" section inside the Output Format code block template, after Criterion-Level Detail and before the closing triple-backtick. Includes the justification table (Dimension, Previous Score, New Score, Evidence Change, Search Performed, Date) and 5 re-scoring rules.
+
+### AGENTS.md Update ✅
+
+**Modified:**
+- `/home/twsowerby/Documents/projects/marketing/AGENTS.md` — Added `competitor-review-mining` and `willingness-to-pay` entries in the Research subsection of Skills Available, after `evidence-quality-audit`.
+
+## Verification
+
+All 6 files read and confirmed:
+1. `skills/competitor-review-mining/SKILL.md` — 204 lines, starts with "# Competitor Review Mining"
+2. `skills/competitor-review-mining/skill.json` — Valid JSON, name matches
+3. `skills/willingness-to-pay/SKILL.md` — 223 lines, starts with "# Willingness-to-Pay Validator"
+4. `skills/willingness-to-pay/skill.json` — Valid JSON, name matches
+5. `skills/viability-score/SKILL.md` — Score Change Justification Log section present in Output Format code block, after Criterion-Level Detail
+6. `/home/twsowerby/Documents/projects/marketing/AGENTS.md` — Both new skills listed in Research subsection after evidence-quality-audit

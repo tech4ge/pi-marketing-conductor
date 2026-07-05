@@ -1,0 +1,5 @@
+{
+  "name": "competitor-review-mining",
+  "description": "Extract customer sentiment, pain points, wish-list items, and switching triggers from competitor reviews on G2, Capterra, Product Hunt, and App Stores. Quasi-primary evidence for positioning, copywriting, and competitive strategy.",
+  "version": "1.0.0"
+}

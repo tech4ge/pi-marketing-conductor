@@ -1,0 +1,74 @@
+# Sprint 3 Implementation Summary
+
+## Changes Completed
+
+### Change 8: Evidence Quality Audit — New Skill ✅
+
+**Created files:**
+- `skills/evidence-quality-audit/SKILL.md` — Full skill definition with:
+  - Evidence inventory table template (Source Artifact, Evidence Type, Topics Covered, Quality Grade, Downstream Consumers, Gaps Identified, Closeable Now?)
+  - Quality grade definitions (A through F with criteria)
+  - Evidence type definitions (Human primary, Digital primary, Secondary, Mixed)
+  - Closeable gaps action items with mandatory gap-closing protocol
+  - Unqualified evidence warnings (C-grade and below)
+  - Pipeline readiness verdict (READY / READY WITH CAVEATS / NOT READY)
+  - Full output format template
+  - Common triggers, related skills
+
+- `skills/evidence-quality-audit/skill.json` — Extension metadata
+
+**Updated file: `AGENTS.md`**
+- Phase 1 pipeline diagram: Added `→ evidence-quality-audit (validates all evidence before strategy consumption)` after market-gap-analysis
+- Pipeline description: Replaced with text that mentions evidence-quality-audit grading Phase 1 evidence
+- Skills Available → Research section: Added evidence-quality-audit entry
+
+### Change 9: Shared Research Protocols ✅
+
+**Created files:**
+- `skills/shared/research-protocols.md` — Shared resource with:
+  - General principles (5 rules for consistent evidence gathering)
+  - Platform-specific protocols: Reddit, G2/Capterra, Industry Reports, Forums/Communities, Google Trends, Job Postings, Competitor Websites
+  - Each protocol includes: search operators, what to extract, quality guardrails
+  - Evidence Quality Scoring Guide (Strong, Moderate, Weak, Anecdotal)
+  - Integration with Skills section (customer-research, viability-score, market-gap-analysis, unit-economics, content-writing)
+
+### Change 10: Evidence Provenance Trail — viability-score output ✅
+
+**Updated file: `skills/viability-score/SKILL.md`**
+- Criterion-Level Detail table: Added two new columns to the header row
+  - Before: `| # | Criterion | Score | Evidence Source |`
+  - After: `| # | Criterion | Score | Evidence Source | Evidence Type | Gap Action |`
+- Added example row 1.1 demonstrating filled columns:
+  - Evidence Type: "Digital primary + cross-skill validation"
+  - Gap Action: "Closeable now → search completed; upgraded from 2 to 2.5"
+- Added example row 1.2 as a template with placeholder values for the new columns
+
+### Change 11: Delegation Closure Check — AGENTS.md ✅
+
+**Updated file: `AGENTS.md`**
+- Mandatory Skill Enforcement: Added item 8 (Delegation closure check) at the end of the numbered list
+- Mandatory Enforcement Points: Added `DELEGATION-CLOSURE-CHECK` bullet at the end of the enforcement points list
+- Both include the full verification checklist: (a) file exists + non-trivial, (b) evidence types present, (c) quality guardrails present, (d) gaps categorized
+
+## Files Modified/Created
+
+| File | Action | Change # |
+|------|--------|----------|
+| `skills/evidence-quality-audit/SKILL.md` | Created | 8 |
+| `skills/evidence-quality-audit/skill.json` | Created | 8 |
+| `skills/shared/research-protocols.md` | Created | 9 |
+| `skills/viability-score/SKILL.md` | Modified | 10 |
+| `AGENTS.md` | Modified | 8, 11 |
+
+## Verification
+
+All changes verified by reading back each file and confirming:
+- ✅ New skill directory and files exist with correct content
+- ✅ AGENTS.md Phase 1 pipeline includes evidence-quality-audit
+- ✅ AGENTS.md pipeline description mentions evidence-quality-audit
+- ✅ AGENTS.md Skills Available includes evidence-quality-audit
+- ✅ AGENTS.md Mandatory Skill Enforcement includes item 8 (Delegation closure check)
+- ✅ AGENTS.md Mandatory Enforcement Points includes DELEGATION-CLOSURE-CHECK
+- ✅ viability-score SKILL.md Criterion-Level Detail table has 6 columns (added Evidence Type + Gap Action)
+- ✅ viability-score example row 1.1 demonstrates the new columns
+- ✅ shared/research-protocols.md exists with platform-specific protocols

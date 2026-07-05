@@ -1,0 +1,33 @@
+{
+  "guardrails": {
+    "strictness": "default",
+    "extraBlockPatterns": [],
+    "extraAllowPatterns": []
+  },
+  "subagents": {
+    "defaultModels": {},
+    "defaultThinking": "high"
+  },
+  "pruning": {
+    "enabledByDefault": false,
+    "keepRecentTurns": 2,
+    "minContentLength": 500
+  },
+  "autoCheckpoint": {
+    "enabledByDefault": true
+  },
+  "companions": {
+    "enabled": {},
+    "dismissed": {
+      "ack_pi-intercom": true,
+      "ack_pi-web-access": true,
+      "ack_pi-review-loop": true,
+      "ack_pi-interview": true,
+      "pi-model-switch": true,
+      "ack_pi-custom-compaction": true,
+      "pi-lsp-client": true,
+      "pi-ast-grep": true,
+      "pi-nested-agents-md": true
+    }
+  }
+}

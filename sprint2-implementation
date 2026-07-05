@@ -1,0 +1,71 @@
+# Sprint 2 Implementation — Completed
+
+## Summary
+
+All 4 P1 changes from the Directive Improvement Plan have been successfully implemented across 8 files. Each change was applied as a targeted edit preserving all existing content.
+
+## Changes Implemented
+
+### Change 4: Researched+ Evidence Tier
+
+**Files modified:**
+1. `skills/viability-score/references/framework.md` — **CREATED** (file didn't exist, was referenced by SKILL.md). Contains the full evidence grading scale with the new 2.5 tier, plus usage rules.
+2. `skills/viability-score/SKILL.md` — Added Researched+ (2.5) row to the evidence grading scale table, added the "Researched+ (2.5) tier" explanatory paragraph after the table, and updated the framework.md link from `framework.md` to `references/framework.md`.
+
+**Key details:**
+- The 2.5 tier row appears between Researched (2) and Validated (3) in the grading table
+- Usage rules in framework.md specify: must document sources, must meet quality guardrails, round 2.5 up to 3 for weighted calculation
+- The SKILL.md note directs agents to see `references/framework.md` for full definition and usage rules
+
+### Change 5: Completeness Self-Assessment Checklist
+
+**Files modified (all 6):**
+1. `skills/viability-score/SKILL.md` ✅
+2. `skills/market-gap-analysis/SKILL.md` ✅
+3. `skills/unit-economics/SKILL.md` ✅
+4. `skills/content-strategy/SKILL.md` ✅
+5. `skills/website-gap-analysis/SKILL.md` ✅
+6. `skills/content-writing/SKILL.md` ✅
+
+**Placement:** Inserted immediately before "## Gap Closer Protocol" in each file, after the preceding content/separator.
+
+**Checklist items:** tool exhaustion check, cross-skill evidence check, evidence continuum check (references Researched+), actionability check, contradiction check, depth check.
+
+### Change 6: AGENTS.md Validation Gate Strengthening
+
+**File:** `/home/twsowerby/Documents/projects/marketing/AGENTS.md`
+
+**Validation Gates Summary table — 4 rows updated:**
+- **Unit Economics:** Added "AND every assumption has external benchmark citation" to pass criteria; updated fail path to flag unvalidated assumptions
+- **Viability Score:** Added "AND no dimension has 'closeable now' gaps that remain uninvestigated" to pass criteria; updated fail path to require NEW evidence with documentation
+- **Content Strategy:** Added "AND is grounded in validated search demand" to pass criteria; added requirement to run seo-keyword-research first if absent
+- **Content Edit:** Added "AND every factual claim has a verifiable source or is flagged as 'unverified'" to pass criteria; updated fail path to tag (not remove) unverified claims
+
+**Phase 3 inline gates — 2 passages updated:**
+- Unit Economics PASS/FAIL gate: Added "every assumption has external benchmark citation" to pass, added "flag any assumption without external validation as 'unvalidated'" to fail
+- Viability Score gate: Added "no 'closeable now' gaps remain uninvestigated" to pass, added "with NEW evidence" and documentation requirements to fail
+
+### Change 7: Evidence Map Enhancement
+
+**File:** `skills/viability-score/SKILL.md`
+
+**Enhancement:** Added the "The Evidence Map is a mandatory intermediate artifact" paragraph after the existing Rule paragraph in the Cross-Skill Evidence Mining section. Specifies that the Evidence Map must be saved as a section in the output under "## Evidence Map" and updated on re-runs.
+
+## Files Modified (Complete List)
+
+| # | File | Changes |
+|---|------|---------|
+| 1 | `skills/viability-score/references/framework.md` | CREATED — Full evidence grading scale + Researched+ + usage rules |
+| 2 | `skills/viability-score/SKILL.md` | Researched+ row added + Researched+ note + Evidence Map enhancement + Completeness Self-Assessment |
+| 3 | `skills/market-gap-analysis/SKILL.md` | Completeness Self-Assessment |
+| 4 | `skills/unit-economics/SKILL.md` | Completeness Self-Assessment |
+| 5 | `skills/content-strategy/SKILL.md` | Completeness Self-Assessment |
+| 6 | `skills/website-gap-analysis/SKILL.md` | Completeness Self-Assessment |
+| 7 | `skills/content-writing/SKILL.md` | Completeness Self-Assessment |
+| 8 | `/home/twsowerby/Documents/projects/marketing/AGENTS.md` | 4 validation gate table rows + 2 inline gate passages |
+
+## Notes
+
+- The `references/framework.md` file did not previously exist but was referenced by SKILL.md. It was created as part of this change with the complete evidence grading scale including the new tier.
+- The SKILL.md `framework.md` link was updated from `framework.md` to `references/framework.md` to match the actual file location.
+- All existing content (Gap Closer Protocol, Output Format, etc.) was preserved in every file.
