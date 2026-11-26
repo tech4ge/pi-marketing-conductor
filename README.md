@@ -204,3 +204,8 @@ Skills adapted from [coreyhaines31/marketingskills](https://github.com/coreyhain
 ## License
 
 Skills adapted from the original repo retain its MIT license. Original package code is MIT.
+
+---
+
+Built and used in production by [Tech4ge](https://tech4ge.au) — managed agentic systems for Australian mid-market businesses. We run our own company on these tools.
+
